@@ -1,0 +1,120 @@
+Delivered-To: roddystevenraveloson@gmail.com
+Received: by 2002:ab4:a1c2:0:b0:269:8827:db22 with SMTP id dk2csp375294ecb;
+        Tue, 10 Sep 2024 05:05:08 -0700 (PDT)
+X-Received: by 2002:a05:651c:1a0b:b0:2f7:669c:93c1 with SMTP id 38308e7fff4ca-2f7669c94efmr46767881fa.14.1725969907807;
+        Tue, 10 Sep 2024 05:05:07 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1725969907; cv=none;
+        d=google.com; s=arc-20160816;
+        b=x37bvbxEjwV9q79diS3iGVMMNoK8Clyol8x5Elwny+C+nBRwB9/6kIWHOcgbUdgWmO
+         W8IsLSCY4iKboyKj4FylGaWGWwB8HUTR4q9RZGnjQbOZCgoHrqFF1keVypw73oo3/bB3
+         DxNkIx1Fu/g+O7Q0E6EPo7rFPL8MyEMH7zii501SfGYr3aUD2JwtilOmF1esHPBgDEqA
+         ZrhGLhUo/6lvpozxmiRrjat4Trh3lb0qZbQ/++RQp+qHwsZqWYO6+rzO8A6arcnWwvd5
+         XOJwlYGNDd4btVaXQuBB5h9LdbM89PgcXjnJ/z+zLT6TWd/SWDv6WNUFINt5MklVEaz+
+         2hoQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20160816;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=p1usnUTi9Ikl3V3PICeJWujSCRgJlmmJnhTjwZWv69o=;
+        fh=+O7AwWYLTHMHJIqm2gfmgwqGtNlDuLUkHoEtLgzJnVU=;
+        b=koYfC8aL3gAvErk8BU3sND5z23co3MoaXecXWVm+yVHLWvEBw6HQOPhFqP1IgwEw0/
+         zqwuw0ML4/VHpG3cngxUmM6WV77lzeB+3DyEIT6HG4Qzr8wn5TbBlq80S/02Ygse9wWJ
+         kfNDvul31K2B5FVyqR7RIBanve9IxEXNP71Mm3IuC0ahwQo37Eq2pXk+jxlPjtcRRLrF
+         O8XPCw5YJdQkAyZ57+q1T7txXuqsmyp8sVRKjNFenMvfOZq4y+uMzmzCUZ5MgLqmZRAD
+         PZnMuVay9jwI1wJc5e1oZPv/PzWZPZL/y93gy0x5yqOsL40HhOKIqJp3IXWl8qYuAfMh
+         lYRg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Ok0pm2C5;
+       spf=pass (google.com: domain of nyaikodelfdalf@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=nyaikodelfdalf@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <nyaikodelfdalf@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 38308e7fff4ca-2f75bfd3eb1sor12093651fa.2.2024.09.10.05.05.07
+        for <roddystevenraveloson@gmail.com>
+        (Google Transport Security);
+        Tue, 10 Sep 2024 05:05:07 -0700 (PDT)
+Received-SPF: pass (google.com: domain of nyaikodelfdalf@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Ok0pm2C5;
+       spf=pass (google.com: domain of nyaikodelfdalf@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=nyaikodelfdalf@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1725969907; x=1726574707; dara=google.com;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=p1usnUTi9Ikl3V3PICeJWujSCRgJlmmJnhTjwZWv69o=;
+        b=Ok0pm2C5ylhyn2GszXd7Ivi4p8VCsbrbGyRtz4GQRxV6Z94CFUOYiHW3PL/yDQDW1k
+         01MHK//7fZHzBP25DZXB/2cgWzW/7Db+GCB1UrvonZZl7fvBSxgivhnvXdc0jsjh5bFD
+         GxCBpzLH29BA9ldVYYEr8wVhQcrBjrDeH/mjYd3HNf8OKKLESDnp+S4HSesNx7qnLNrf
+         QMvSe53cdRBcJbsX+3cihQj8X8b/cjGfjQlbL25Mjhv9bdN9ARZr/17PTyGfImABJw4q
+         0faXeM2zuX/nsYQ9xSBEBzcqpTG2E9wwkZL8Je41nEFgF8gI/2tvyHz/T7lEIqVk0qQ8
+         C7WQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1725969907; x=1726574707;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to;
+        bh=p1usnUTi9Ikl3V3PICeJWujSCRgJlmmJnhTjwZWv69o=;
+        b=nlyILAhegduxn0ovfUjBBI9MDeSvvSMhFs9nJGD8bN3K6Rb0k2N10WSkvlTh0vVF33
+         ReI6l9myvZmAzSmU6KlYdm9xF0s7o4M0P0jS/qU3ylSRLMlUYZji4F+hy9iPrdwoZE2b
+         nM/qIelkKxUK//rmBbflir5jibOaLbS/WqUZ4lnfjDkyVzls+WhAGV+0F64sJA3cfNOj
+         mg7L3N5cLKK9mG0oeWfWbnAPJY/9LG175+06gnPgKSYuMo1LaYYoVH1zJYOsENBRejLn
+         rCdn2pl7oCkGTyiFXqwCQWC4a80ym750EWfR18zPZx5qPJUgoCfx18/hDUXh6O6Q5WmL
+         dsvQ==
+X-Gm-Message-State: AOJu0YwwbLys3J8xOKVfq2ZbREYoEoTH9MsJIPR4nnfBNaPQIQG2VYqc
+	WDjjeuLHGh/+G085It8CWg2Vaj5g7X3oUN6bafL1og/KoYGWB9SwIqOqC86+YsXaW2afhBHDtKi
+	VypoK00wNBcvFBMDiGrCnHnCk4D9Elg==
+X-Google-Smtp-Source: AGHT+IGItdLUDTLMTO1zevblVTPdk+r6+AseVdtRtxlwx5UEM2ITupjwODJPQ2HtE6I0nFn/OhPbmk9LznvwGLebZn8=
+X-Received: by 2002:a2e:510a:0:b0:2f6:5921:f35b with SMTP id
+ 38308e7fff4ca-2f75b8b894dmr56215891fa.27.1725969906577; Tue, 10 Sep 2024
+ 05:05:06 -0700 (PDT)
+MIME-Version: 1.0
+References: <CAGMw_rEs_bvSYwB0mqAqAwOG6naqGQeLX_m0zTRxMYbdnaqiFg@mail.gmail.com>
+In-Reply-To: <CAGMw_rEs_bvSYwB0mqAqAwOG6naqGQeLX_m0zTRxMYbdnaqiFg@mail.gmail.com>
+From: NyAiko DELF DALF <nyaikodelfdalf@gmail.com>
+Date: Tue, 10 Sep 2024 15:04:53 +0300
+Message-ID: <CACU0xNCJFJkhUdW0saHrWRY9RzsrXkiU=h6KjyJRtoDNu_0d9g@mail.gmail.com>
+Subject: Re: salama tompoko
+To: Roddy Steven Raveloson <roddystevenraveloson@gmail.com>
+Content-Type: multipart/alternative; boundary="0000000000002cbc990621c2af52"
+
+--0000000000002cbc990621c2af52
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Je vous envoie ci-joint les documents demand=C3=A9s
+ 75 COURS DELF DALF
+<https://drive.google.com/drive/folders/1A8bkCv8iwROjBhz5jg2NW5qNP2UhYWc4>
+
+Le mar. 10 sept. 2024 =C3=A0 15:03, Roddy Steven Raveloson <
+roddystevenraveloson@gmail.com> a =C3=A9crit :
+
+>
+>
+
+--0000000000002cbc990621c2af52
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr">Je vous envoie ci-joint les documents=C2=A0demand=C3=A9s<b=
+r><div class=3D"gmail_chip gmail_drive_chip" style=3D"width:386px;height:20=
+px;max-height:20px;background-color:#f5f5f5;margin:6px 0;padding:10px;color=
+:#222;font:normal 400 14px/20px &#39;Google Sans&#39;,sans-serif;border:1px=
+ solid #ddd"><a href=3D"https://drive.google.com/drive/folders/1A8bkCv8iwRO=
+jBhz5jg2NW5qNP2UhYWc4" target=3D"_blank" style=3D"color:rgb(32,33,36);displ=
+ay:inline-block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;t=
+ext-decoration:none;border:none;width:100%" aria-label=3D"75 COURS DELF DAL=
+F"><img style=3D"vertical-align: text-bottom; border: none; padding-right: =
+10px; height: 20px;" alt=3D"" src=3D"https://drive-thirdparty.googleusercon=
+tent.com/16/type/application/vnd.google-apps.folder+shared">=C2=A0<span dir=
+=3D"ltr" style=3D"vertical-align:bottom">75 COURS DELF DALF</span></a></div=
+></div><br><div class=3D"gmail_quote"><div dir=3D"ltr" class=3D"gmail_attr"=
+>Le=C2=A0mar. 10 sept. 2024 =C3=A0=C2=A015:03, Roddy Steven Raveloson &lt;<=
+a href=3D"mailto:roddystevenraveloson@gmail.com">roddystevenraveloson@gmail=
+.com</a>&gt; a =C3=A9crit=C2=A0:<br></div><blockquote class=3D"gmail_quote"=
+ style=3D"margin:0px 0px 0px 0.8ex;border-left:1px solid rgb(204,204,204);p=
+adding-left:1ex"><div dir=3D"ltr"><br></div>
+</blockquote></div>
+
+--0000000000002cbc990621c2af52--

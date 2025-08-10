@@ -1,0 +1,226 @@
+/* Base Styles */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #f8f9fa 60%, #e3e6f3 100%);
+}
+
+/* Header Styles */
+.dashboard-header {
+  background: linear-gradient(90deg, #1F1c2c 80%, #928DAB 100%);
+  color: white;
+  padding: 0;
+  box-shadow: 0 4px 18px rgba(146,141,171,0.13);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Logo section */
+.dashboard-logo {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.logo-img {
+  height: 52px;
+  margin-right: 14px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(146,141,171,0.10);
+}
+
+.logo-text {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: 1.5px;
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  text-shadow: 0 2px 12px #928dab44;
+}
+
+/* Main navigation */
+.main-nav {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.nav-list {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  transition: all 0.22s cubic-bezier(.4,2,.3,1);
+  background: transparent;
+  position: relative;
+}
+
+.main-nav a.active {
+  color: #1F1c2c;
+  background: linear-gradient(90deg, #f8f9fa 60%, #928DAB 100%);
+  box-shadow: 0 2px 12px #928dab22;
+}
+
+.main-nav a:hover {
+  background: linear-gradient(90deg, #928DAB 0%, #1F1c2c 100%);
+  color: #fff;
+  transform: translateY(-2px) scale(1.07);
+  box-shadow: 0 4px 16px #928dab33;
+}
+
+/* User section */
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 0 0 auto;
+}
+
+.user-icon {
+  font-size: 26px;
+  color: #fff;
+  background: linear-gradient(135deg, #928DAB 60%, #1F1c2c 100%);
+  border-radius: 50%;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px #928dab22;
+  transition: background 0.2s, transform 0.2s;
+}
+.user-icon:hover {
+  background: linear-gradient(135deg, #1F1c2c 60%, #928DAB 100%);
+  transform: scale(1.08);
+}
+
+.logout-link {
+  color: #928DAB;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  background: transparent;
+  border: 2px solid #928DAB;
+  box-shadow: none;
+  transition: background 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+.logout-link:hover {
+  background: rgba(146,141,171,0.12);
+  border-color: #1F1c2c;
+  color: #1F1c2c;
+  transform: scale(1.08);
+}
+
+/* Content Area */
+.dashboard-content {
+  flex: 1;
+  padding: 1.5rem;
+  background: linear-gradient(120deg, #fff 80%, #e3e6f3 100%);
+  margin: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(146,141,171,0.08);
+  overflow-x: auto;
+}
+
+/* Mobile Menu */
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.7rem;
+  cursor: pointer;
+  z-index: 101;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  .nav-list {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 1.5rem;
+  }
+  .nav-list {
+    gap: 1rem;
+  }
+  .dashboard-content {
+    margin: 0.75rem;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-container {
+    padding: 0 1rem;
+  }
+  .mobile-menu-toggle {
+    display: block;
+  }
+  .main-nav {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #1F1c2c 80%, #928DAB 100%);
+    padding: 1rem 0;
+    transform: translateY(-100%);
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 100;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .main-nav.mobile-open {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  .nav-list {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0 1rem;
+  }
+  .nav-list li {
+    width: 100%;
+  }
+  .main-nav a {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+  }
+  .dashboard-content {
+    margin: 0.5rem;
+    padding: 0.75rem;
+  }
+}

@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+body {
+  background: linear-gradient(120deg, #23213a 0%, #1F1c2c 100%);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #23213a;
+}
+
+/* Container principal */
+.registration-container {
+  max-width: 1100px;
+  margin: 48px auto;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #23213a55;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  backdrop-filter: blur(14px);
+  border: 2px solid #928dab55;
+}
+
+/* Titre */
+.registration-title {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 900;
+  font-family: 'Permanent Marker', cursive;
+  background: linear-gradient(90deg, #928DAB 0%, #23213a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 2.5rem;
+  letter-spacing: 1.5px;
+}
+
+/* Container form + image côte à côte */
+.registration-form-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* Formulaire à gauche */
+.registration-form {
+  flex: 1 1 45%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  min-width: 300px;
+}
+
+/* Groupe de champ */
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full {
+  grid-column: span 2;
+}
+
+/* Label */
+label {
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: #23213a;
+}
+
+/* Inputs et selects */
+input,
+select {
+  padding: 0.75rem 1rem;
+  border: 1.8px solid #928dab77;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.8);
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #23213a;
+  outline: none;
+  background: #fff;
+}
+
+/* Icônes dans inputs */
+.form-group.with-icon {
+  position: relative;
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 10px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.form-group.with-icon input,
+.form-group.with-icon select {
+  padding-left: 35px !important;
+  width: 100%;
+}
+
+/* Logo à droite */
+.registration-logo {
+  flex: 1 1 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registration-logo img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 4px 24px #23213a33;
+}
+
+/* Bouton */
+.registration-btn {
+  grid-column: span 2;
+  background: linear-gradient(90deg, #23213a, #928DAB);
+  color: white;
+  padding: 0.9rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(35, 33, 58, 0.3);
+}
+
+.registration-btn:hover {
+  background: linear-gradient(90deg, #928DAB, #23213a);
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px #928DAB66;
+}
+
+/* Message après envoi */
+.registration-message {
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: 500;
+  color: #3cb371;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .registration-form-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .registration-form {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .registration-btn {
+    grid-column: span 1;
+  }
+
+  .registration-logo {
+    max-width: 300px;
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .registration-logo img {
+    max-width: 100%;
+  }
+}

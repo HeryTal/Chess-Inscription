@@ -1,0 +1,93 @@
+.profile-container {
+  max-width: 550px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-avatar {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #43cea2;
+  margin-bottom: 1rem;
+}
+
+.edit-btn {
+  background: #43cea2;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.edit-btn:hover {
+  background-color: #2ebc90;
+}
+
+.profile-details {
+  margin-top: 2rem;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.profile-details p {
+  margin: 0.5rem 0;
+  color: #333;}
+.profile-container {
+  position: relative;
+  max-width: 600px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden; /* pour cacher tout dépassement */
+}
+
+/* Couverture en arrière-plan sur la moitié haute */
+.profile-container::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 50%; /* moitié de la hauteur */
+  background-image: url('http://localhost:3002/images/logo.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.8); /* optionnel : assombrit un peu la couverture */
+  z-index: 0; /* derrière le contenu */
+}
+
+/* Pour que le contenu soit devant le ::before */
+.profile-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Ajuste le style de l'avatar pour qu'il soit au-dessus de la couverture */
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  z-index: 2;
+  position: relative;
+  background-color: white;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
